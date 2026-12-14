@@ -1,5 +1,9 @@
 # Cloud AI Serverless AWS
 
+<div align="center">
+  <img src="assets/aws-rag-banner.svg" alt="AWS Serverless RAG and MLOps project banner" width="100%"/>
+</div>
+
 > **Flagship portfolio project:** LLM/RAG + MLOps + AWS Cloud AI
 
 A production-oriented reference architecture for serving enterprise RAG workloads on AWS. The project combines **Amazon Bedrock Knowledge Bases**, **LLM inference**, **Redis caching**, **event-driven document ingestion**, **ML evaluation with MLflow**, **Terraform Infrastructure as Code**, and **GitHub Actions CI**.
@@ -53,7 +57,9 @@ A production-oriented reference architecture for serving enterprise RAG workload
   eval dataset -> retrieval/answer scoring -> MLflow -> promotion decision -> versioned config
 ```
 
-See [`docs/architecture.svg`](docs/architecture.svg) for a renderable diagram.
+![AWS RAG architecture](docs/architecture.svg)
+
+The diagram separates the synchronous question-answering path from the asynchronous document-ingestion and evaluation paths.
 
 ## Repository layout
 
