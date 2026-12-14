@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-label="AWS RAG & MLOps Platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset="1" stop-color="#102B4C"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#7BD8FF"/></linearGradient>
+  </defs>
+  <rect width="1400" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1250" cy="40" r="220" fill="#1D4C7A" opacity=".12"/>
+  <circle cx="930" cy="330" r="260" fill="#1B68A0" opacity=".10"/>
+  
+        <g fill="none" stroke="#3975B5" stroke-width="3" opacity=".85">
+          <path d="M850 190 C810 190 790 160 800 130 C810 100 840 90 870 100 C885 55 940 45 975 75 C1015 45 1075 65 1085 115 C1135 110 1165 145 1150 180 C1140 205 1115 215 1085 215 H850"/>
+          <path d="M900 225 V285 M980 225 V285 M1060 225 V285"/>
+        </g>
+        <g fill="#67B4FF"><circle cx="900" cy="285" r="7"/><circle cx="980" cy="285" r="7"/><circle cx="1060" cy="285" r="7"/></g>
+  <rect x="76" y="72" width="7" height="212" rx="3" fill="url(#line)"/>
+  <text x="112" y="158" fill="#F3F7FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">AWS RAG & MLOps Platform</text>
+  <text x="114" y="210" fill="#B7C9DD" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23">Amazon Bedrock  •  Serverless AWS  •  Terraform  •  Evaluation</text>
+  <text x="114" y="282" fill="#79BFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">ERAJ ZAFAR  /  ENGINEERING PORTFOLIO</text>
+</svg>
